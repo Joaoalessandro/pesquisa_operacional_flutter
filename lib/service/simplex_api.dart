@@ -6,7 +6,7 @@ import '../model/simplex_problem.dart';
 import '../model/simplex_result.dart';
 
 class SimplexApi {
-  SimplexApi({this.baseUrl = 'http://217.216.90.4:8080'});
+  SimplexApi({this.baseUrl = 'http://localhost:8080'});
 
   final String baseUrl;
 
